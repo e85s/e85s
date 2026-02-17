@@ -2,7 +2,7 @@
 
 ![Header](https://img.shields.io/badge/Welcome-👋-blueviolet?style=for-the-badge)
 
-17-year-oldheading into the **Air Force** for **Cyber Security** .  
+Im 17 years old heading into the **Air Force** for **Cyber Security** .  
 Passionate about **FiveM development**, bot creation, and building reliable systems.  
 
 💻 **Current Roles:**  
