@@ -54,8 +54,8 @@ Currently expanding my skills in:
 
 ## 📊 GitHub Stats
 
-![Owen's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)  
+![Owen's GitHub stats](https://github-readme-stats.vercel.app/api?username=e85s&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=e85s&layout=compact&theme=tokyonight)  
 
 ---
 
